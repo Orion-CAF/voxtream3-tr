@@ -1,6 +1,6 @@
 # voxtream3-tr
 
-Orion CAF's Turkish fine-tuning recipe for VoXtream3. This repository contains the Colab training notebook and the scripts that prepare Turkish Common Voice clips, build the training stores, and launch the fine-tuning run. The checkpoint and NVIDIA GPU inference instructions are on [Hugging Face](https://huggingface.co/OrionCAF/voxtream3-tr).
+Orion CAF's Turkish fine-tuning recipe for VoXtream3. This repository contains the Colab training notebook and the scripts that prepare Turkish Common Voice clips, build the training stores, and launch the fine-tuning run. The checkpoint and NVIDIA GPU inference instructions are on [Hugging Face](https://huggingface.co/OrionCAF/voxtream3-tr-release).
 
 [Open the training notebook in Colab](https://colab.research.google.com/github/Orion-CAF/voxtream3-tr/blob/main/train-common-voice-tr.ipynb)
 
