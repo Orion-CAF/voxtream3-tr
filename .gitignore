@@ -1,0 +1,25 @@
+# Local credentials and machine files
+.env
+.env.*
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Data and generated run artifacts
+archives/
+selected-audio/
+data/
+datasets/
+work/
+stores/
+samples/
+run-*/
+*.safetensors
+*.ckpt
+*.parquet
+*.tsv
+*.tar.gz
+*.mp3
+*.wav
+*.flac
